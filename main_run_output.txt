@@ -1,0 +1,55 @@
+﻿============================================================
+  VANET ML Security ù Multi-Attack Detection System
+============================================================
+  Track:        a
+  Data dir:     data
+  Output dir:   results
+  Estimators:   100
+  Demo mode:    False
+============================================================
+
+--- Track A: Sybil Detection ---
+[Sybil] Loading per-sender features: data\veremi\..\veremi_final_dataset\veremi_sender_features.csv
+[Sybil] 732 senders (624 benign, 108 attack)
+[Sybil] Using 38 features
+[Sybil]   Type  0 (benign      ): 624
+[Sybil]   Type  1 (ConstPos    ): 21
+[Sybil]   Type  2 (ConstPosOff ): 18
+[Sybil]   Type  4 (RandomPos   ): 26
+[Sybil]   Type  8 (RandPosOff  ): 41
+[Sybil]   Type 16 (EventStop   ): 2
+[Sybil] Train: 549 senders (14.8% attack)
+[Sybil] Test:  183 senders (14.8% attack)
+[Sybil] Random Forest trained ù 100 trees, 38 features
+[Sybil] Top 10 features:
+    speed_mismatch_mean                 0.0894
+    implied_speed_var                   0.0830
+    accel_mean                          0.0684
+    implied_speed_mean                  0.0677
+    implied_speed_max                   0.0630
+    speed_mismatch_max                  0.0622
+    max_trajectory_corr                 0.0543
+    speed_violation_rate                0.0509
+    accel_var                           0.0459
+    teleport_rate                       0.0387
+[Plot] Confusion matrix saved to results\figures\sybil_confusion_matrix.png
+[Plot] Feature importance saved to results\figures\sybil_feature_importance.png
+[Plot] ROC curve saved to results\figures\sybil_roc_curve.png
+
+==================================================
+Track: SYBIL
+==================================================
+              precision    recall  f1-score   support
+
+           0       0.96      1.00      0.98       156
+           1       1.00      0.78      0.88        27
+
+    accuracy                           0.97       183
+   macro avg       0.98      0.89      0.93       183
+weighted avg       0.97      0.97      0.97       183
+
+
+[Report] Metrics saved to results\figures\metrics_summary.csv
+[Report] Full report saved to results\figures\evaluation_report.txt
+
+[OK] Pipeline complete in 0.9s

@@ -1,0 +1,164 @@
+﻿python : C:\Users\Poorav 
+Satija\.gemini\antigravity\scratch\process_veremi_sybil.py:475: 
+ConstantInputWarning: An input array is constant; the correlation 
+coefficient is not defined.
+At line:1 char:1
++ python process_veremi_sybil.py 2>&1 | Out-File -Encoding utf8 
+sybil_o ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Poorav...is 
+no    t defined.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  corr_x, _ = pearsonr(xi, xj)
+C:\Users\Poorav 
+Satija\.gemini\antigravity\scratch\process_veremi_sybil.py:476: 
+ConstantInputWarning: An input array is constant; the correlation 
+coefficient is not defined.
+  corr_y, _ = pearsonr(yi, yj)
+C:\Users\Poorav 
+Satija\.gemini\antigravity\scratch\process_veremi_sybil.py:475: 
+NearConstantInputWarning: An input array is nearly constant; the 
+computed correlation coefficient may be inaccurate.
+  corr_x, _ = pearsonr(xi, xj)
+C:\Users\Poorav 
+Satija\.gemini\antigravity\scratch\process_veremi_sybil.py:476: 
+NearConstantInputWarning: An input array is nearly constant; the 
+computed correlation coefficient may be inaccurate.
+  corr_y, _ = pearsonr(yi, yj)
+============================================================
+  VeReMi Sybil Detection ù Correct Pipeline
+  Using Type 3 (CLAIMED positions where lies happen)
+============================================================
+============================================================
+STEP 1: Parsing Type 3 Messages (Received BSMs)
+============================================================
+Found 54 extracted scenarios
+  veins_maat.uc1.14505212.180205_165444: 2243 type3 msgs, 34 senders, 2 attackers
+  veins_maat.uc1.14505217.180205_165512: 10678 type3 msgs, 98 senders, 3 attackers
+  veins_maat.uc1.14505220.180205_165459: 1151 type3 msgs, 69 senders, 2 attackers
+  veins_maat.uc1.14505224.180205_165538: 3548 type3 msgs, 85 senders, 3 attackers
+  veins_maat.uc1.14505226.180205_165525: 1151 type3 msgs, 69 senders, 2 attackers
+  veins_maat.uc1.14505230.180205_165605: 9741 type3 msgs, 98 senders, 11 attackers
+  veins_maat.uc1.14505231.180205_165604: 1149 type3 msgs, 68 senders, 2 attackers
+  veins_maat.uc1.14505268.180205_170055: 2287 type3 msgs, 34 senders, 2 attackers
+  veins_maat.uc1.14505270.180205_170055: 1236 type3 msgs, 33 senders, 2 attackers
+  veins_maat.uc1.14505274.180205_170128: 11176 type3 msgs, 98 senders, 2 attackers
+  veins_maat.uc1.14505286.180205_170242: 11029 type3 msgs, 98 senders, 8 attackers
+  veins_maat.uc1.14505296.180205_170519: 4024 type3 msgs, 84 senders, 6 attackers
+  veins_maat.uc1.14505297.180205_170506: 564 type3 msgs, 54 senders, 0 attackers
+  veins_maat.uc1.14505410.180205_171632: 1166 type3 msgs, 34 senders, 2 attackers
+  veins_maat.uc1.14505420.180205_171840: 296 type3 msgs, 28 senders, 2 attackers
+  veins_maat.uc1.14505434.180205_172002: 10301 type3 msgs, 98 senders, 3 attackers
+  veins_maat.uc1.14505440.180205_172032: 9183 type3 msgs, 97 senders, 6 attackers
+  veins_maat.uc1.14505451.180205_172215: 11242 type3 msgs, 98 senders, 16 attackers
+  veins_maat.uc1.14505565.180205_174922: 2548 type3 msgs, 35 senders, 7 attackers
+  veins_maat.uc1.14505567.180205_174926: 2329 type3 msgs, 38 senders, 5 attackers
+  veins_maat.uc1.14505582.180205_175442: 11324 type3 msgs, 98 senders, 4 attackers
+  veins_maat.uc1.14505681.180205_181326: 11044 type3 msgs, 97 senders, 9 attackers
+  veins_maat.uc1.14505782.180205_182824: 11154 type3 msgs, 96 senders, 17 attackers
+  veins_maat.uc1.14505918.180205_192512: 816 type3 msgs, 85 senders, 1 attackers
+  veins_maat.uc1.14505930.180205_192941: 825 type3 msgs, 86 senders, 1 attackers
+  veins_maat.uc1.14505955.180205_193736: 1183 type3 msgs, 35 senders, 0 attackers
+  veins_maat.uc1.14505960.180205_194129: 29 type3 msgs, 6 senders, 0 attackers
+  veins_maat.uc1.14505961.180205_194115: 440 type3 msgs, 35 senders, 0 attackers
+  veins_maat.uc1.14505969.180205_194456: 844 type3 msgs, 35 senders, 2 attackers
+  veins_maat.uc1.14505977.180205_194729: 5722 type3 msgs, 89 senders, 0 attackers
+  veins_maat.uc1.14505978.180205_194848: 322 type3 msgs, 30 senders, 0 attackers
+  veins_maat.uc1.14505982.180205_194910: 951 type3 msgs, 52 senders, 0 attackers
+  veins_maat.uc1.14505987.180205_195012: 862 type3 msgs, 42 senders, 1 attackers
+  veins_maat.uc1.14505988.180205_195028: 751 type3 msgs, 47 senders, 0 attackers
+
+Total Type 3 messages: 143309
+Unique senders: 157
+Labeled messages: 66962 (benign=57584, attack=9378)
+
+============================================================
+STEP 2: Per-Sender Features (from CLAIMED positions)
+============================================================
+Per-sender features: 732 senders
+  Benign:  624
+  Attack:  108
+    Type  0: 624
+    Type  1: 21
+    Type  2: 18
+    Type  4: 26
+    Type  8: 41
+    Type 16: 2
+
+============================================================
+STEP 3: Cross-Sender Similarity Features
+============================================================
+Trajectories computed for 2018 senders
+Cross-sender features added for 2018 senders
+
+============================================================
+STEP 4: Feature Separability Analysis
+============================================================
+
+  Feature                                   Benign       Attack      Sep
+  ----------------------------------------------------------------------
+  pos_variance                          35961.6880 5146414.6071    1.223 ***
+  pos_x_range                             181.2272    2858.3990    1.282 ***
+  pos_y_range                             448.7889    2444.4103    1.190 ***
+  is_constant_pos                           0.0112       0.2130    1.017 ***
+  implied_speed_mean                        8.7514     720.3164    1.185 ***
+  implied_speed_max                        25.0280    2822.6571    1.332 ***
+  implied_speed_var                       128.8883 2850667.0540    1.143 ***
+  implied_speed_median                      5.1956     386.1382    0.787 ***
+  speed_violation_rate                      0.0000       0.2570    1.794 ***
+  teleport_rate                             0.0000       0.2146    1.744 ***
+  claimed_speed_mean                       23.5842      23.8979    0.024
+  claimed_speed_var                         6.1720       8.2929    0.200 *
+  claimed_speed_max                        25.4629      26.2690    0.072
+  speed_mismatch_mean                      14.9640     730.3689    1.195 ***
+  speed_mismatch_max                       23.8783    2814.7725    1.332 ***
+  heading_change_mean                       0.6176       0.7712    0.308 ***
+  heading_change_max                        1.4475       1.9614    0.550 ***
+  heading_var                               0.5056       0.9028    0.517 ***
+  accel_mean                             5478.0223  351773.8879    1.180 ***
+  accel_max                             23330.2844 2283103.6976    1.226 ***
+  accel_var                           121127554.9696 1786145594264.0776    1.073 ***
+  msg_count                                92.2228      86.7500    0.073
+  msg_rate                                  8.6024       7.6362    0.019
+  time_span                                31.3462      30.9352    0.015
+  time_gap_mean                             0.5381       0.6214    0.141
+  time_gap_var                              1.2888       1.5089    0.041
+  time_gap_max                              2.8910       2.6852    0.041
+  rssi_mean                                 0.0000       0.0000    0.000
+  rssi_var                                  0.0000       0.0000    0.000
+  rssi_range                                0.0000       0.0000    0.002
+  noise_magnitude                           0.0000       0.0000    0.000
+  n_receivers                               8.0288       6.8148    0.253 *
+  min_neighbor_dist                        42.2514     235.8090    0.713 ***
+  max_position_overlap                      0.1395       0.1866    0.195 *
+  max_trajectory_corr                       0.9487       0.6490    1.188 ***
+  n_close_neighbors                         5.3942       4.8148    0.096
+
+  Top features by separation:
+    speed_violation_rate                1.794
+    teleport_rate                       1.744
+    implied_speed_max                   1.332
+    speed_mismatch_max                  1.332
+    pos_x_range                         1.282
+    accel_max                           1.226
+    pos_variance                        1.223
+    speed_mismatch_mean                 1.195
+    pos_y_range                         1.190
+    max_trajectory_corr                 1.188
+
+  Features with sep > 0.15: 23/36
+
+============================================================
+STEP 5: Saving to veremi_final_dataset
+============================================================
+  Type 3 messages -> data\veremi_final_dataset\veremi_type3_messages.csv (143309 rows)
+  Sender features -> data\veremi_final_dataset\veremi_sender_features.csv (732 rows)
+
+============================================================
+  COMPLETE in 36.9s
+  Senders:   732
+  Benign:    624
+  Attack:    108
+  Features:  36
+============================================================

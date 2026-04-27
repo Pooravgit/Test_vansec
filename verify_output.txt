@@ -1,0 +1,135 @@
+﻿
+============================================================
+  1. DATA LOADING & BASIC INTEGRITY
+============================================================
+  [PASS] Sender CSV found: data\veremi_final_dataset\veremi_sender_features.csv
+  [INFO] Shape: (732, 43)
+  [PASS] Column 'sender_pseudo' present
+  [PASS] Column 'scenario' present
+  [PASS] Column 'label' present
+  [PASS] Column 'attack_type' present
+
+============================================================
+  2. LABEL INTEGRITY
+============================================================
+  [PASS] Labels consistent with attack_type (label=1 iff attack_type>0)
+  [INFO] Class distribution: Benign=624, Attack=108, ratio=5.8:1
+  [INFO] Attack types in attack class:
+attack_type
+1     21
+2     18
+4     26
+8     41
+16     2
+  [PASS] No unlabeled (label=-1) senders present
+
+============================================================
+  3. FEATURE SANITY CHECKS
+============================================================
+  [INFO] Feature columns (38): ['pos_variance', 'pos_x_range', 'pos_y_range', 'is_constant_pos', 'implied_speed_mean', 'implied_speed_max', 'implied_speed_var', 'implied_speed_median', 'speed_violation_rate', 'teleport_rate'] ...
+  [PASS] No inf values in features
+  [PASS] No NaN values in features
+  [WARN] Zero-variance (constant) features: ['noise_magnitude']
+  [INFO] is_in_sybil_cluster rates: benign=92.0%, attack=72.2%
+  [WARN] Most benign senders are ALSO in DBSCAN clusters ù clusters may not isolate attackers well
+
+============================================================
+  4. DATA LEAKAGE CHECK
+============================================================
+  [WARN] DBSCAN clustering (is_in_sybil_cluster, sybil_cluster_size) is computed on the FULL dataset.
+  [WARN] These features use info from test-set senders at TRAINING time = TRANSDUCTIVE LEAKAGE.
+  [WARN] Impact: Minor if scenarios don't overlap. Worth noting in your report.
+  [PASS] Per-sender behavioral features (speed, heading, etc.) use only that sender's own messages ù no leakage
+  [WARN] Cross-sender similarity features (min_neighbor_dist, max_position_overlap, max_trajectory_corr) are computed across ALL senders (train+test). Minor transductive leakage ù typically acceptable in VANET research since it simulates real-time network observation.
+  [WARN] sender_pseudo appears with MULTIPLE labels in different scenarios: 37 pseudonyms
+  [INFO]   This is EXPECTED ù same pseudonym ID reused across scenarios (different physical vehicles).
+  [INFO]   train_test_split is done on individual (sender, scenario) rows, which is CORRECT.
+  [INFO] Checking for (sender_pseudo, scenario) pair overlap in simulated train/test split...
+  [PASS] No (sender_pseudo, scenario) pair leaks between train and test
+  [INFO] Train attack rate: 14.8%, Test attack rate: 14.8%
+  [PASS] Stratification is working correctly (attack rates ~equal in train/test)
+
+============================================================
+  5. MODEL SANITY ù CROSS-VALIDATION & BASELINES
+============================================================
+  [INFO] Dummy (stratified random) CV F1=0.156
+  [INFO] Dummy (majority class) CV   F1=0.000
+  [INFO] 
+  5-Fold CV (ALL features, including DBSCAN+cross-sender):
+  [INFO]     Train F1=0.995  |  Test F1=0.892  |  Test AUC=0.978  |  Test Acc=0.970
+  [PASS] Model substantially beats random baseline (delta_F1 = 0.736)
+  [PASS] No significant overfitting (train-test F1 gap = 0.104)
+  [INFO] 
+  5-Fold CV (CORE features only ù no DBSCAN/cross-sender):
+  [INFO]     Train F1=0.972  |  Test F1=0.865  |  Test AUC=0.950  |  Test Acc=0.962
+  [INFO] 
+  F1 boost from DBSCAN+cross-sender features: +0.026
+  [INFO] DBSCAN features provide modest benefit (core physics features do most of the work).
+
+============================================================
+  6. HOLD-OUT EVALUATION (25% test, matching main.py)
+============================================================
+  [INFO] Hold-out metrics (n=183):
+  [INFO]   Accuracy  = 0.9672
+  [INFO]   Precision = 1.0000
+  [INFO]   Recall    = 0.7778
+  [INFO]   F1        = 0.8750
+  [INFO]   AUC-ROC   = 0.9753
+  [INFO]   Confusion Matrix:
+[[156   0]
+ [  6  21]]
+  [INFO]     TN=156, FP=0, FN=6, TP=21
+  [INFO]     False Positive Rate (FPR) = 0.0000
+  [INFO]     False Negative Rate (FNR) = 0.2222
+  [PASS] Accuracy 0.9672 >= 0.95
+  [PASS] F1 0.8750 >= 0.80 - good attack detection
+  [PASS] AUC-ROC 0.9753 - excellent discrimination
+
+  Full classification report:
+              precision    recall  f1-score   support
+
+      Benign       0.96      1.00      0.98       156
+      Attack       1.00      0.78      0.88        27
+
+    accuracy                           0.97       183
+   macro avg       0.98      0.89      0.93       183
+weighted avg       0.97      0.97      0.97       183
+
+
+============================================================
+  7. PER-ATTACK-TYPE ACCURACY
+============================================================
+  [INFO]   Type  0 (benign      ): n=156  accuracy=1.000  (benign correctly classified)
+  [INFO]   Type  1 (ConstPos    ): n=  4  accuracy=1.000  detected=4/4
+  [INFO]   Type  2 (ConstPosOff ): n=  6  accuracy=0.167  detected=1/6
+  [INFO]   Type  4 (RandomPos   ): n=  7  accuracy=1.000  detected=7/7
+  [INFO]   Type  8 (RandPosOff  ): n= 10  accuracy=0.900  detected=9/10
+
+============================================================
+  8. DBSCAN CLUSTER QUALITY ANALYSIS
+============================================================
+  [INFO] Total senders in DBSCAN clusters: 652
+  [INFO]   Attackers in clusters: 78
+  [INFO]   Benign in clusters:    574
+  [INFO]   DBSCAN attacker recall: 78/108 = 72.2%
+  [INFO]   DBSCAN false positive (benign in cluster): 574/624 = 92.0%
+  [PASS] DBSCAN recall=72% ù captures a reasonable proportion of attackers
+
+============================================================
+  9. FINAL VERDICT
+============================================================
+
+  Issues found: 0
+  No critical issues found!
+
+  Summary of verification:
+  ----------------------------------------------------------------
+  [OK]  Labels:     Correctly derived from attack_type
+  [OK]  Features:   No inf/NaN; derived from CLAIMED positions (Type 3)
+  [OK]  Split:      Stratified 75/25, no (sender,scenario) pair overlap
+  [OK]  Model:      Random Forest with class_weight='balanced'
+  [!!]  DBSCAN:     Computed on full dataset (transductive) - minor leakage
+  [!!]  Cross-sim:  Also computed on full dataset - minor leakage
+  [OK]  Eval:       Proper hold-out + CV with multiple metrics
+  ----------------------------------------------------------------
+

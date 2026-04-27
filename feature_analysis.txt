@@ -1,0 +1,65 @@
+﻿Shape: (322, 34)
+Columns: ['sender_id', 'scenario', 'pos_variance', 'pos_x_range', 'pos_y_range', 'is_stationary', 'noise_magnitude', 'speed_mean', 'speed_var', 'speed_max', 'speed_min', 'speed_noise_mag', 'implied_speed_mean', 'implied_speed_var', 'implied_speed_max', 'speed_discrepancy', 'speed_discrepancy_max', 'impossible_jump_rate', 'accel_mean', 'accel_max', 'accel_var', 'heading_change_mean', 'heading_change_max', 'msg_count', 'msg_rate', 'time_span', 'time_gap_mean', 'time_gap_var', 'time_gap_max', 'rssi_mean', 'rssi_var', 'rssi_range', 'attack_type', 'label']
+
+=== ZERO/LOW VARIANCE FEATURES ===
+  ZERO: is_stationary = [0]
+  ZERO: noise_magnitude = [0.]
+  ZERO: speed_noise_mag = [0.]
+  ZERO: impossible_jump_rate = [0.]
+  ZERO: time_gap_mean = [0.1 0.1 0.1 0.1 0.1]
+  ZERO: time_gap_var = [5.29395592e-25 3.17427281e-24 5.26573001e-25 3.18206531e-24
+ 5.46908456e-25]
+  ZERO: time_gap_max = [0.1 0.1]
+  ZERO: rssi_mean = [3.51728330e-08 2.75266354e-08 8.12260443e-08 6.43183010e-08
+ 8.90948689e-07]
+  ZERO: rssi_var = [2.60611555e-14 1.51197902e-14 1.11584587e-13 6.72776955e-14
+ 1.03761600e-11]
+  ZERO: rssi_range = [2.01488783e-06 1.39778947e-06 3.63629927e-06 2.69251937e-06
+ 3.12894335e-05]
+
+=== BENIGN vs ATTACK COMPARISON ===
+  Benign: 244, Attack: 78
+
+  Feature                              Benign Mean  Attack Mean   Sep(std)
+  ---------------------------------------------------------------------------
+  pos_variance                          41398.6498   45739.5817      0.132
+  pos_x_range                             162.1280     219.4697      0.218
+  pos_y_range                             535.8127     510.5548      0.072
+  is_stationary                             0.0000       0.0000      0.000
+  noise_magnitude                           0.0000       0.0000      0.000
+  speed_mean                               25.6586      24.1018      0.126
+  speed_var                                 6.1866      11.4915      0.279
+  speed_max                                27.3997      26.6248      0.074
+  speed_min                                22.8893      20.6839      0.143
+  speed_noise_mag                           0.0000       0.0000      0.000
+  implied_speed_mean                       25.5117      23.9391      0.129
+  implied_speed_var                        11.4549      17.2737      0.294
+  implied_speed_max                        30.2775      29.8848      0.041
+  speed_discrepancy                         0.1995       0.2109      0.040
+  speed_discrepancy_max                    27.1178      25.7747      0.112
+  impossible_jump_rate                      0.0000       0.0000      0.000
+  accel_mean                                0.6552       0.6244      0.092
+  accel_max                                 2.2187       2.4520      0.186
+  accel_var                                 0.7662       0.7671      0.001
+  heading_change_mean                       0.0039       0.0034      0.107
+  heading_change_max                        0.3308       0.3818      0.078
+  msg_count                               315.8443     374.2821      0.223
+  msg_rate                                 10.0643      10.0684      0.039
+  time_span                                31.4844      37.3282      0.223
+  time_gap_mean                             0.1000       0.1000      0.000
+  time_gap_var                              0.0000       0.0000      0.000
+  time_gap_max                              0.1000       0.1000      0.000
+  rssi_mean                                 0.0000       0.0000      0.000
+  rssi_var                                  0.0000       0.0000      0.000
+  rssi_range                                0.0000       0.0000      0.000
+
+  Useful features (sep > 0.1): 12/30
+  Features: ['pos_variance', 'pos_x_range', 'speed_mean', 'speed_var', 'speed_min', 'implied_speed_mean', 'implied_speed_var', 'speed_discrepancy_max', 'accel_max', 'heading_change_mean', 'msg_count', 'time_span']
+
+=== ATTACK TYPE BREAKDOWN ===
+  Type  0: 244 senders
+  Type  1:  15 senders
+  Type  2:  10 senders
+  Type  4:  20 senders
+  Type  8:  30 senders
+  Type 16:   3 senders

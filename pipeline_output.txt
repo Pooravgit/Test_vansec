@@ -1,0 +1,98 @@
+﻿============================================================
+  VANET ML Security ù Multi-Attack Detection System
+============================================================
+  Track:        all
+  Data dir:     data
+  Output dir:   results
+  Estimators:   50
+  Demo mode:    False
+============================================================
+
+--- Track A: Sybil Detection ---
+[Sybil] Loaded 20000 train / 5000 test messages
+[Sybil] FV2 features computed ù 194 RSSI bins
+[Sybil] BCM model trained ù 50 trees
+[Plot] Confusion matrix saved to results\figures\sybil_confusion_matrix.png
+[Plot] Feature importance saved to results\figures\sybil_feature_importance.png
+[Plot] ROC curve saved to results\figures\sybil_roc_curve.png
+[Sybil] Model saved to results\models\sybil.pkl
+
+--- Track B: Blackhole Detection ---
+[Blackhole] Loading Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv...
+[Blackhole] Loading Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv...
+[Blackhole] Loading Friday-WorkingHours-Morning.pcap_ISCX.csv...
+[Blackhole] Loading Monday-WorkingHours.pcap_ISCX.csv...
+[Blackhole] Loading Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv...
+[Blackhole] Loading Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv...
+[Blackhole] Loading Tuesday-WorkingHours.pcap_ISCX.csv...
+[Blackhole] Loading Wednesday-workingHours.pcap_ISCX.csv...
+[Blackhole] Loaded 80000 flows ù 55857 benign / 24143 attack
+[Blackhole] Train: 56000 / Test: 24000
+[Blackhole] Model trained ù 50 trees, 18 features
+[Plot] Confusion matrix saved to results\figures\blackhole_confusion_matrix.png
+[Plot] Feature importance saved to results\figures\blackhole_feature_importance.png
+[Plot] ROC curve saved to results\figures\blackhole_roc_curve.png
+[Blackhole] Model saved to results\models\blackhole.pkl
+
+--- Track C: Grayhole Detection ---
+[Grayhole] Loading Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv...
+[Grayhole] Loading Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv...
+[Grayhole] Loading Friday-WorkingHours-Morning.pcap_ISCX.csv...
+[Grayhole] Loading Monday-WorkingHours.pcap_ISCX.csv...
+[Grayhole] Loading Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv...
+[Grayhole] Loading Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv...
+[Grayhole] Loading Tuesday-WorkingHours.pcap_ISCX.csv...
+[Grayhole] Loading Wednesday-workingHours.pcap_ISCX.csv...
+[Grayhole] Built 255 node features ù 150 benign / 105 attack
+[Grayhole] Train: 178 / Test: 77
+[Grayhole] Model trained ù 50 trees
+[Plot] Confusion matrix saved to results\figures\grayhole_confusion_matrix.png
+[Plot] Feature importance saved to results\figures\grayhole_feature_importance.png
+[Plot] ROC curve saved to results\figures\grayhole_roc_curve.png
+[Grayhole] Model saved to results\models\grayhole.pkl
+
+==================================================
+Track: SYBIL
+==================================================
+              precision    recall  f1-score   support
+
+           0       0.87      0.97      0.92      3271
+           1       0.93      0.72      0.81      1729
+
+    accuracy                           0.88      5000
+   macro avg       0.90      0.84      0.86      5000
+weighted avg       0.89      0.88      0.88      5000
+
+
+==================================================
+Track: BLACKHOLE
+==================================================
+              precision    recall  f1-score   support
+
+           0       0.97      0.98      0.98     16757
+           1       0.96      0.93      0.94      7243
+
+    accuracy                           0.97     24000
+   macro avg       0.96      0.96      0.96     24000
+weighted avg       0.97      0.97      0.97     24000
+
+
+==================================================
+Track: GRAYHOLE
+==================================================
+              precision    recall  f1-score   support
+
+           0       1.00      1.00      1.00        45
+           1       1.00      1.00      1.00        32
+
+    accuracy                           1.00        77
+   macro avg       1.00      1.00      1.00        77
+weighted avg       1.00      1.00      1.00        77
+
+
+[Report] Metrics saved to results\figures\metrics_summary.csv
+[Report] Full report saved to results\figures\evaluation_report.txt
+[Plot] ROC comparison saved to results\figures\roc_comparison.png
+[Plot] Metric comparison saved to results\figures\metric_comparison.png
+
+[OK] Pipeline complete in 5.2s

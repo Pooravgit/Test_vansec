@@ -1,0 +1,121 @@
+﻿
+=================================================================
+  TRACK A  --  SYBIL ATTACK DETECTION  (VeReMi)
+=================================================================
+[Sybil] Loading per-sender features: data\veremi\..\veremi_final_dataset\veremi_sender_features.csv
+[Sybil] 732 senders (624 benign, 108 attack)
+[Sybil] Using 38 features
+[Sybil]   Type  0 (benign      ): 624
+[Sybil]   Type  1 (ConstPos    ): 21
+[Sybil]   Type  2 (ConstPosOff ): 18
+[Sybil]   Type  4 (RandomPos   ): 26
+[Sybil]   Type  8 (RandPosOff  ): 41
+[Sybil]   Type 16 (EventStop   ): 2
+[Sybil] Train: 549 senders (14.8% attack)
+[Sybil] Test:  183 senders (14.8% attack)
+[Sybil] Random Forest trained ù 100 trees, 38 features
+[Sybil] Top 10 features:
+    speed_mismatch_mean                 0.0894
+    implied_speed_var                   0.0830
+    accel_mean                          0.0684
+    implied_speed_mean                  0.0677
+    implied_speed_max                   0.0630
+    speed_mismatch_max                  0.0622
+    max_trajectory_corr                 0.0543
+    speed_violation_rate                0.0509
+    accel_var                           0.0459
+    teleport_rate                       0.0387
+
+  Sybil Confusion Matrix:
+                 Pred Benign   Pred Attack
+  True Benign          156             0
+  True Attack            6            21
+
+              precision    recall  f1-score   support
+
+      Benign       0.96      1.00      0.98       156
+      Attack       1.00      0.78      0.88        27
+
+    accuracy                           0.97       183
+   macro avg       0.98      0.89      0.93       183
+weighted avg       0.97      0.97      0.97       183
+
+
+=================================================================
+  TRACK B  --  BLACKHOLE ATTACK DETECTION  (CIC-IDS2017)
+=================================================================
+[Blackhole] Loading Friday-WorkingHours-Afternoon-DDos.pcap_ISCX.csv...
+[Blackhole] Loading Friday-WorkingHours-Afternoon-PortScan.pcap_ISCX.csv...
+[Blackhole] Loading Friday-WorkingHours-Morning.pcap_ISCX.csv...
+[Blackhole] Loading Monday-WorkingHours.pcap_ISCX.csv...
+[Blackhole] Loading Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv...
+[Blackhole] Loading Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv...
+[Blackhole] Loading Tuesday-WorkingHours.pcap_ISCX.csv...
+[Blackhole] Loading Wednesday-workingHours.pcap_ISCX.csv...
+[Blackhole] Loaded 2827876 flows ù 2271320 benign / 556556 attack
+[Blackhole] Train: 1979513 / Test: 848363
+[Blackhole] Model trained ù 100 trees, 18 features
+
+  Blackhole Confusion Matrix:
+                 Pred Benign   Pred Attack
+  True Benign       672566          8830
+  True Attack         1974        164993
+
+              precision    recall  f1-score   support
+
+      Benign       1.00      0.99      0.99    681396
+      Attack       0.95      0.99      0.97    166967
+
+    accuracy                           0.99    848363
+   macro avg       0.97      0.99      0.98    848363
+weighted avg       0.99      0.99      0.99    848363
+
+
+=================================================================
+  TRACK C  --  GRAYHOLE ATTACK DETECTION  (CIC-IDS2017)
+=================================================================
+[Grayhole] Loading Thursday-WorkingHours-Afternoon-Infilteration.pcap_ISCX.csv...
+[Grayhole] Loading Thursday-WorkingHours-Morning-WebAttacks.pcap_ISCX.csv...
+[Grayhole] Built 9180 node features ù 9180 benign / 0 attack
+[Grayhole] Train: 6426 / Test: 2754
+[Grayhole] Model trained ù 100 trees
+
+  Grayhole Confusion Matrix:
+                 Pred Benign   Pred Attack
+  (single-class result: [[2754]])
+
+python : Traceback (most recent 
+call last):
+At line:1 char:1
++ python run_all_tracks.py 2>&1 | 
+Out-File -Encoding utf8 
+all_tracks_ou ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : Not 
+   Specified: (Traceback (most r  
+  ecent call last)::String) [],   
+  RemoteException
+    + FullyQualifiedErrorId : Nat 
+   iveCommandError
+ 
+  File "C:\Users\Poorav Satija\.ge
+mini\antigravity\scratch\run_all_t
+racks.py", line 142, in <module>
+    print(classification_report(gh
+_res["y_true"], gh_res["y_pred"],
+  File "C:\Users\Poorav Satija\App
+Data\Local\Programs\Python\Python3
+10\lib\site-packages\sklearn\utils
+\_param_validation.py", line 213, 
+in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Poorav Satija\App
+Data\Local\Programs\Python\Python3
+10\lib\site-packages\sklearn\metri
+cs\_classification.py", line 
+2648, in classification_report
+    raise ValueError(
+ValueError: Number of classes, 1, 
+does not match size of 
+target_names, 2. Try specifying 
+the labels parameter

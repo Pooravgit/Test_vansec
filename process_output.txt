@@ -1,0 +1,149 @@
+﻿============================================================
+  VeReMi -> Sybil Detection: Process & Feature Extract
+============================================================
+============================================================
+STEP 1: Parsing VeReMi JSON Logs
+============================================================
+Found 10 extracted scenarios
+
+  Scenario: veins_maat.uc1.14505212.180205_165444
+  Results dir: .../results/
+  JSON files: 20
+  Nodes: 20 (18 benign, 2 attackers)
+  Attack types present: {1}
+  [SKIP] No JSON files in veins_maat.uc1.14505213.180205_165444
+
+  Scenario: veins_maat.uc1.14505268.180205_170055
+  Results dir: .../results/
+  JSON files: 20
+  Nodes: 20 (18 benign, 2 attackers)
+  Attack types present: {2}
+
+  Scenario: veins_maat.uc1.14505270.180205_170055
+  Results dir: .../results/
+  JSON files: 12
+  Nodes: 12 (10 benign, 2 attackers)
+  Attack types present: {2}
+
+  Scenario: veins_maat.uc1.14505410.180205_171632
+  Results dir: .../results/
+  JSON files: 13
+  Nodes: 13 (11 benign, 2 attackers)
+  Attack types present: {4}
+
+  Scenario: veins_maat.uc1.14505420.180205_171840
+  Results dir: .../results/
+  JSON files: 5
+  Nodes: 5 (3 benign, 2 attackers)
+  Attack types present: {4}
+
+  Scenario: veins_maat.uc1.14505565.180205_174922
+  Results dir: .../results/
+  JSON files: 24
+  Nodes: 24 (17 benign, 7 attackers)
+  Attack types present: {8}
+
+  Scenario: veins_maat.uc1.14505567.180205_174926
+  Results dir: .../results/
+  JSON files: 24
+  Nodes: 24 (19 benign, 5 attackers)
+  Attack types present: {8}
+  [SKIP] No JSON files in veins_maat.uc1.14505967.180205_194248
+
+  Scenario: veins_maat.uc1.14505969.180205_194456
+  Results dir: .../results/
+  JSON files: 9
+  Nodes: 9 (7 benign, 2 attackers)
+  Attack types present: {16}
+
+============================================================
+PARSING RESULTS
+  Self-beacons (type 2): 31201 messages
+  Received BSMs (type 3): 12949 messages
+  Unique senders (beacons): 27
+  Attack distribution (beacons):
+    0: 23786
+    8: 3691
+    4: 1533
+    2: 1001
+    16: 609
+    1: 581
+  Unique senders (BSMs): 26
+  Sender attack distribution (BSMs):
+      0: 5008
+      8: 783
+      2: 282
+      1: 156
+      16: 53
+      4: 30
+
+============================================================
+STEP 2: Computing Per-Sender Behavioral Features
+============================================================
+Per-sender features: 127 senders
+  Benign:  103
+  Attack:  24
+
+  Attack type breakdown:
+    0: 103
+    1: 2
+    2: 4
+    4: 4
+    8: 12
+    16: 2
+
+  Feature columns (30 features):
+    pos_variance: mean=45774.6026, std=25538.2541
+    pos_x_range: mean=77.9358, std=90.0766
+    pos_y_range: mean=667.8802, std=287.8619
+    is_stationary: mean=0.0000, std=0.0000
+    noise_magnitude: mean=0.0000, std=0.0000
+    speed_mean: mean=31.1880, std=8.0056
+    speed_var: mean=2.5071, std=9.3244
+    speed_max: mean=31.9818, std=6.5165
+    speed_min: mean=30.3899, std=9.6259
+    speed_noise_mag: mean=0.0000, std=0.0000
+    implied_speed_mean: mean=31.0007, std=7.9272
+    implied_speed_var: mean=8.8794, std=10.2405
+    implied_speed_max: mean=32.4732, std=6.6457
+    speed_discrepancy: mean=0.2223, std=0.1805
+    speed_discrepancy_max: mean=31.6062, std=7.5123
+    impossible_jump_rate: mean=0.0000, std=0.0000
+    accel_mean: mean=0.5181, std=0.1857
+    accel_max: mean=1.6935, std=0.8793
+    accel_var: mean=0.5028, std=0.5726
+    heading_change_mean: mean=0.0019, std=0.0026
+    heading_change_max: mean=0.1253, std=0.3353
+    msg_count: mean=245.6772, std=132.7382
+    msg_rate: mean=10.0564, std=0.0492
+    time_span: mean=24.4677, std=13.2738
+    time_gap_mean: mean=0.1000, std=0.0000
+    time_gap_var: mean=0.0000, std=0.0000
+    time_gap_max: mean=0.1000, std=0.0000
+    rssi_mean: mean=0.0000, std=0.0000
+    rssi_var: mean=0.0000, std=0.0000
+    rssi_range: mean=0.0000, std=0.0000
+
+============================================================
+STEP 3: Data Sufficiency Assessment
+============================================================
+  Total senders:  127
+  Benign:         103 (81.1%)
+  Attack:         24 (18.9%)
+  Attack ratio:   0.23
+
+  [OK] 127 senders -- decent for initial training
+       More data would improve generalization
+
+============================================================
+STEP 4: Saving Processed Data
+============================================================
+  Self-beacons -> data\veremi_final_dataset\veremi_self_beacons.csv (31201 rows)
+  Received BSMs -> data\veremi_final_dataset\veremi_received_bsms.csv (12949 rows)
+  Sender features -> data\veremi_final_dataset\veremi_sender_features.csv (127 rows)
+
+  [OK] All data saved to data\veremi_final_dataset/
+
+============================================================
+  DONE in 1.4s
+============================================================

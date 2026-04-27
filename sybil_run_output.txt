@@ -1,0 +1,352 @@
+﻿python : C:\Users\Poorav Satija\.g
+emini\antigravity\scratch\process_
+veremi_sybil.py:477: 
+ConstantInputWarning: An input 
+array is constant; the 
+correlation coefficient is not 
+defined.
+At line:1 char:1
++ python process_veremi_sybil.py 
+2>&1 | Out-File -Encoding utf8 
+sybil_r ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~
+    + CategoryInfo          : Not 
+   Specified: (C:\Users\Poorav..  
+  .is not defined.:String) [],    
+ RemoteException
+    + FullyQualifiedErrorId : Nat 
+   iveCommandError
+ 
+  corr_x, _ = pearsonr(xi, xj)
+C:\Users\Poorav Satija\.gemini\ant
+igravity\scratch\process_veremi_sy
+bil.py:478: ConstantInputWarning: 
+An input array is constant; the 
+correlation coefficient is not 
+defined.
+  corr_y, _ = pearsonr(yi, yj)
+C:\Users\Poorav Satija\.gemini\ant
+igravity\scratch\process_veremi_sy
+bil.py:477: 
+NearConstantInputWarning: An 
+input array is nearly constant; 
+the computed correlation 
+coefficient may be inaccurate.
+  corr_x, _ = pearsonr(xi, xj)
+C:\Users\Poorav Satija\.gemini\ant
+igravity\scratch\process_veremi_sy
+bil.py:478: 
+NearConstantInputWarning: An 
+input array is nearly constant; 
+the computed correlation 
+coefficient may be inaccurate.
+  corr_y, _ = pearsonr(yi, yj)
+============================================================
+  VeReMi Sybil Detection ù Correct Pipeline
+  Using Type 3 (CLAIMED positions where lies happen)
+============================================================
+============================================================
+STEP 1: Parsing Type 3 Messages (Received BSMs)
+============================================================
+Found 54 extracted scenarios
+  veins_maat.uc1.14505212.180205_165444: 2243 type3 msgs, 34 senders, 2 attackers
+  veins_maat.uc1.14505217.180205_165512: 10678 type3 msgs, 98 senders, 3 attackers
+  veins_maat.uc1.14505220.180205_165459: 1151 type3 msgs, 69 senders, 2 attackers
+  veins_maat.uc1.14505224.180205_165538: 3548 type3 msgs, 85 senders, 3 attackers
+  veins_maat.uc1.14505226.180205_165525: 1151 type3 msgs, 69 senders, 2 attackers
+  veins_maat.uc1.14505230.180205_165605: 9741 type3 msgs, 98 senders, 11 attackers
+  veins_maat.uc1.14505231.180205_165604: 1149 type3 msgs, 68 senders, 2 attackers
+  veins_maat.uc1.14505268.180205_170055: 2287 type3 msgs, 34 senders, 2 attackers
+  veins_maat.uc1.14505270.180205_170055: 1236 type3 msgs, 33 senders, 2 attackers
+  veins_maat.uc1.14505274.180205_170128: 11176 type3 msgs, 98 senders, 2 attackers
+  veins_maat.uc1.14505286.180205_170242: 11029 type3 msgs, 98 senders, 8 attackers
+  veins_maat.uc1.14505296.180205_170519: 4024 type3 msgs, 84 senders, 6 attackers
+  veins_maat.uc1.14505297.180205_170506: 564 type3 msgs, 54 senders, 0 attackers
+  veins_maat.uc1.14505410.180205_171632: 1166 type3 msgs, 34 senders, 2 attackers
+  veins_maat.uc1.14505420.180205_171840: 296 type3 msgs, 28 senders, 2 attackers
+  veins_maat.uc1.14505434.180205_172002: 10301 type3 msgs, 98 senders, 3 attackers
+  veins_maat.uc1.14505440.180205_172032: 9183 type3 msgs, 97 senders, 6 attackers
+  veins_maat.uc1.14505451.180205_172215: 11242 type3 msgs, 98 senders, 16 attackers
+  veins_maat.uc1.14505565.180205_174922: 2548 type3 msgs, 35 senders, 7 attackers
+  veins_maat.uc1.14505567.180205_174926: 2329 type3 msgs, 38 senders, 5 attackers
+  veins_maat.uc1.14505582.180205_175442: 11324 type3 msgs, 98 senders, 4 attackers
+  veins_maat.uc1.14505681.180205_181326: 11044 type3 msgs, 97 senders, 9 attackers
+  veins_maat.uc1.14505782.180205_182824: 11154 type3 msgs, 96 senders, 17 attackers
+  veins_maat.uc1.14505918.180205_192512: 816 type3 msgs, 85 senders, 1 attackers
+  veins_maat.uc1.14505930.180205_192941: 825 type3 msgs, 86 senders, 1 attackers
+  veins_maat.uc1.14505955.180205_193736: 1183 type3 msgs, 35 senders, 0 attackers
+  veins_maat.uc1.14505960.180205_194129: 29 type3 msgs, 6 senders, 0 attackers
+  veins_maat.uc1.14505961.180205_194115: 440 type3 msgs, 35 senders, 0 attackers
+  veins_maat.uc1.14505969.180205_194456: 844 type3 msgs, 35 senders, 2 attackers
+  veins_maat.uc1.14505977.180205_194729: 5722 type3 msgs, 89 senders, 0 attackers
+  veins_maat.uc1.14505978.180205_194848: 322 type3 msgs, 30 senders, 0 attackers
+  veins_maat.uc1.14505982.180205_194910: 951 type3 msgs, 52 senders, 0 attackers
+  veins_maat.uc1.14505987.180205_195012: 862 type3 msgs, 42 senders, 1 attackers
+  veins_maat.uc1.14505988.180205_195028: 751 type3 msgs, 47 senders, 0 attackers
+
+Total Type 3 messages: 143309
+Unique senders: 157
+Labeled messages: 66962 (benign=57584, attack=9378)
+
+============================================================
+STEP 2: Per-Sender Features (from CLAIMED positions)
+============================================================
+Per-sender features: 732 senders
+  Benign:  624
+  Attack:  108
+    Type  0: 624
+    Type  1: 21
+    Type  2: 18
+    Type  4: 26
+    Type  8: 41
+    Type 16: 2
+
+============================================================
+STEP 3: Cross-Sender Similarity Features
+============================================================
+Trajectories computed for 2018 senders
+Cross-sender features added for 2018 senders
+
+============================================================
+STEP 3.5: DBSCAN Sybil Identity Clustering
+  'Which IDs are actually the SAME physical vehicle?'
+============================================================
+  Cluster 1: IDs=[7, 13, 67, 73, 121, 127, 133, 157, 163, 193, 199, 211], attacks={0}
+  Cluster 2: IDs=[25, 31, 61, 85, 91, 97, 103, 109, 115, 139, 145, 169], attacks={0}
+  Cluster 3: IDs=[49, 79, 151, 175, 205], attacks={1} <-- SYBIL
+  Cluster 4: IDs=[7, 13, 19, 25, 193, 205, 211, 217, 223, 241, 247, 265, 277, 283, 295, 313, 319, 337, 343, 349, 355, 361, 367, 373, 379, 397, 409, 427, 469, 475, 487, 505, 511, 529], attacks={0}
+  Cluster 5: IDs=[31, 37, 55, 61, 73, 85, 91, 97, 109, 115, 121, 133, 139, 151, 157, 163, 169, 175, 181, 229, 235, 259, 271, 301, 307, 325, 385, 391, 403, 415, 433, 439, 445, 451, 457, 481, 493, 523, 541, 553, 565, 583, 589], attacks={0, 1} <-- SYBIL
+  Cluster 6: IDs=[43, 49, 67], attacks={0}
+  Cluster 7: IDs=[289, 421, 547, 571], attacks={0}
+  Cluster 8: IDs=[517, 535], attacks=set()
+  Cluster 9: IDs=[7, 247, 253, 265, 283, 295, 325], attacks=set()
+  Cluster 10: IDs=[25, 31, 37, 235, 331, 337, 343, 349, 541, 619, 625, 631, 637], attacks={0}
+  Cluster 11: IDs=[49, 133, 517, 547], attacks=set()
+  Cluster 12: IDs=[55, 67, 73, 91, 115, 145, 229, 259, 271, 289, 301, 313, 355, 367, 391, 403, 505, 523], attacks={1} <-- SYBIL
+  Cluster 13: IDs=[151, 187, 199, 445, 463], attacks=set()
+  Cluster 14: IDs=[451, 457, 475, 481, 487, 577], attacks=set()
+  Cluster 15: IDs=[7, 13, 19, 25, 193, 205, 211, 217, 241, 247, 265, 277, 283, 295, 313, 319, 337, 343, 349, 355, 361, 367, 373, 397, 409, 427, 469, 475, 487, 511, 529], attacks={0}
+  Cluster 16: IDs=[31, 37, 55, 67, 73, 91, 97, 121, 145, 175, 187, 223, 235, 259, 271, 301, 307, 379, 421, 433, 439, 445, 457, 505, 523, 541, 553], attacks={0, 1} <-- SYBIL
+  Cluster 17: IDs=[43, 49], attacks=set()
+  Cluster 18: IDs=[61, 85, 109, 115, 133, 151, 157, 169, 403, 415, 493], attacks={0}
+  Cluster 19: IDs=[289, 571], attacks=set()
+  Cluster 20: IDs=[7, 247, 253, 265, 283, 295, 325], attacks=set()
+  Cluster 21: IDs=[25, 31, 37, 235, 331, 337, 343, 349, 541, 619, 631, 637], attacks={0}
+  Cluster 22: IDs=[49, 133, 517, 547], attacks=set()
+  Cluster 23: IDs=[55, 67, 73, 91, 115, 145, 229, 259, 271, 289, 301, 313, 355, 367, 391, 403, 505, 523, 535, 625], attacks={1} <-- SYBIL
+  Cluster 24: IDs=[151, 187, 199, 445, 463], attacks=set()
+  Cluster 25: IDs=[451, 457, 475, 481, 487, 577], attacks=set()
+  Cluster 26: IDs=[7, 13, 19, 25, 193, 205, 211, 217, 241, 247, 277, 283, 295, 313, 319, 337, 343, 349, 355, 367, 373, 409, 427, 475, 487, 511, 529], attacks={0}
+  Cluster 27: IDs=[31, 37, 49, 55, 61, 73, 85, 91, 97, 121, 139, 145, 175, 223, 229, 235, 259, 265, 271, 301, 307, 331, 361, 379, 385, 397, 421, 433, 439, 445, 457, 469, 505, 523, 541, 553, 559, 565, 571, 583, 589], attacks={0, 1} <-- SYBIL
+  Cluster 28: IDs=[43, 67], attacks={0}
+  Cluster 29: IDs=[109, 133, 151, 157, 163, 169, 181, 403, 415, 451, 493], attacks={0}
+  Cluster 30: IDs=[517, 535], attacks=set()
+  Cluster 31: IDs=[7, 247, 253, 265, 283, 295], attacks=set()
+  Cluster 32: IDs=[25, 31, 37, 235, 331, 343, 349, 541, 619, 631, 637], attacks={0}
+  Cluster 33: IDs=[49, 133, 517, 547], attacks=set()
+  Cluster 34: IDs=[55, 67, 73, 91, 115, 145, 229, 259, 271, 289, 301, 313, 325, 337, 355, 367, 391, 403, 505, 523, 535, 613, 625], attacks={1} <-- SYBIL
+  Cluster 35: IDs=[151, 187, 199, 445, 463], attacks=set()
+  Cluster 36: IDs=[451, 457, 475, 481, 487, 577], attacks=set()
+  Cluster 37: IDs=[25, 31, 49, 85, 91, 97, 103, 109, 115, 139, 145, 151, 169, 175], attacks={0, 2} <-- SYBIL
+  Cluster 38: IDs=[67, 73], attacks={0}
+  Cluster 39: IDs=[121, 127, 133, 157, 163, 193, 199, 205, 211], attacks={0}
+  Cluster 40: IDs=[7, 13], attacks={0}
+  Cluster 41: IDs=[19, 67], attacks={2} <-- SYBIL
+  Cluster 42: IDs=[25, 31, 37, 43, 49, 55, 79, 85, 91, 97, 103, 109, 121, 133, 139, 157, 163, 169, 181, 193, 199], attacks={0}
+  Cluster 43: IDs=[61, 175], attacks=set()
+  Cluster 44: IDs=[151, 187], attacks={2} <-- SYBIL
+  Cluster 45: IDs=[211, 217], attacks={0}
+  Cluster 46: IDs=[7, 13, 19, 25, 193, 205, 211, 217, 223, 241, 247, 265, 277, 283, 295, 313, 319, 337, 343, 349, 355, 361, 367, 373, 379, 397, 409, 427, 445, 469, 475, 487, 505, 511, 529], attacks={0}
+  Cluster 47: IDs=[31, 37, 55, 61, 73, 85, 91, 97, 109, 115, 121, 133, 139, 151, 157, 163, 169, 175, 181, 229, 235, 259, 271, 301, 307, 385, 391, 403, 415, 433, 439, 451, 457, 463, 493, 523, 553, 565, 583, 589], attacks={0, 2} <-- SYBIL
+  Cluster 48: IDs=[43, 49, 67], attacks={0}
+  Cluster 49: IDs=[289, 421, 547, 571], attacks={0}
+  Cluster 50: IDs=[331, 517, 535], attacks={0}
+  Cluster 51: IDs=[7, 13, 19, 25, 193, 205, 211, 217, 223, 241, 247, 265, 277, 283, 295, 313, 319, 337, 343, 349, 355, 361, 367, 373, 379, 397, 409, 427, 445, 469, 475, 487, 505, 511, 529], attacks={0, 2} <-- SYBIL
+  Cluster 52: IDs=[31, 37, 55, 61, 73, 85, 91, 97, 109, 115, 121, 133, 139, 151, 157, 163, 169, 175, 181, 229, 235, 259, 271, 301, 307, 385, 391, 403, 415, 433, 439, 451, 457, 463, 493, 523, 553, 565, 583, 589], attacks={0, 2} <-- SYBIL
+  Cluster 53: IDs=[43, 49, 67], attacks={0}
+  Cluster 54: IDs=[331, 517, 535], attacks={2} <-- SYBIL
+  Cluster 55: IDs=[421, 547, 571], attacks={0, 2} <-- SYBIL
+  Cluster 56: IDs=[7, 13, 19, 25, 193, 205, 211, 217, 223, 241, 247, 265, 277, 283, 295, 313, 319, 337, 343, 349, 355, 367, 373, 379], attacks={0, 2} <-- SYBIL
+  Cluster 57: IDs=[31, 37, 55, 67, 73, 91, 97, 121, 175, 187, 229, 235, 259, 271, 301, 307, 433, 439, 457, 463, 523, 553, 583], attacks={0, 2} <-- SYBIL
+  Cluster 58: IDs=[43, 49], attacks=set()
+  Cluster 59: IDs=[61, 85, 109, 115, 133, 151, 157, 169, 289, 403, 415, 493], attacks={0}
+  Cluster 60: IDs=[361, 427], attacks={2} <-- SYBIL
+  Cluster 61: IDs=[409, 445, 475, 487, 505, 511, 559], attacks={2} <-- SYBIL
+  Cluster 62: IDs=[7, 247, 253, 265, 271, 283, 289, 295, 325, 505, 523, 535], attacks=set()
+  Cluster 63: IDs=[25, 31, 37, 235, 301, 331, 337, 343, 349, 391, 457, 475, 481, 487, 619, 625, 631, 637], attacks=set()
+  Cluster 64: IDs=[49, 133, 145, 187, 199, 445, 463, 547], attacks=set()
+  Cluster 65: IDs=[55, 73, 115, 313], attacks=set()
+  Cluster 66: IDs=[7, 13, 19, 25, 31, 43, 61, 73, 85, 97, 103, 109, 115, 121, 127, 133, 139, 145, 157, 163, 169, 175, 187, 193, 199, 211, 217], attacks={0}
+  Cluster 67: IDs=[7, 13, 25, 31, 37, 43, 49, 55, 61, 103, 121, 133, 139, 151, 157, 163, 169, 175], attacks={0}
+  Cluster 68: IDs=[73, 193], attacks=set()
+  Cluster 69: IDs=[7, 13, 19, 25, 31, 37, 43, 49, 55, 61, 67, 73, 85, 91, 97, 109, 115, 121, 127, 133, 139, 145, 151, 157, 163, 169, 175, 181, 187, 193, 205, 211, 217, 223, 229, 235, 241, 247, 265, 271, 277, 283, 289, 295, 301, 307, 319, 325, 337, 343, 349, 355, 361, 367, 379, 391, 397, 403, 409, 415, 421, 427, 433, 439, 445, 451, 457, 463, 469, 475, 487, 493, 499, 505, 511, 529, 541, 553, 559, 565, 571, 577, 583, 589], attacks={0}
+  Cluster 70: IDs=[517, 535], attacks=set()
+  Cluster 71: IDs=[7, 13, 19, 25, 31, 37, 43, 49, 55, 61, 67, 73, 79, 85, 91, 97, 103, 109, 115, 121, 127, 133, 139, 151, 157, 163, 169, 175, 181, 187, 193, 217, 223, 229, 241, 265, 271, 277, 283, 295, 301, 307, 313, 319, 325, 331, 337, 343, 349, 355, 361, 367, 373, 379, 391, 403, 415, 421, 427, 433, 439, 445, 451, 463, 469, 475, 481, 487, 493, 505, 511, 517, 529, 535, 541, 553, 559, 565, 577, 583, 589], attacks={0}
+  Cluster 72: IDs=[145, 205, 211, 235, 247, 259, 397, 409, 457, 523], attacks={4} <-- SYBIL
+  Cluster 73: IDs=[7, 13, 19, 25, 31, 37, 43, 55, 67, 73, 91, 97, 109, 115, 121, 127, 133, 151, 157, 163, 169, 175, 181, 187, 205, 211, 235, 241, 259, 265, 271, 277, 289, 295, 301, 307, 325, 331, 337, 343, 355, 361, 367, 373, 379, 391, 403, 421, 433, 445, 451, 469, 475, 481, 487, 493, 505, 511, 523, 553, 559, 565, 577], attacks={0}
+  Cluster 74: IDs=[49, 61, 85, 145, 193, 217, 223, 229, 247, 283, 313, 319, 349, 397, 409, 415, 427, 439, 457, 463, 529, 535, 541], attacks={4} <-- SYBIL
+  Cluster 75: IDs=[7, 13, 67, 121, 127, 163, 187, 193, 199, 205, 211, 217], attacks={0, 8} <-- SYBIL
+  Cluster 76: IDs=[25, 31, 61, 85, 91, 97, 103, 109, 115, 145, 169], attacks={0}
+  Cluster 77: IDs=[49, 73], attacks={8} <-- SYBIL
+  Cluster 78: IDs=[133, 139, 151, 157, 175], attacks={8} <-- SYBIL
+  Cluster 79: IDs=[7, 13], attacks={0}
+  Cluster 80: IDs=[19, 67, 103, 109], attacks={8} <-- SYBIL
+  Cluster 81: IDs=[25, 31, 37, 43, 49, 55, 79, 85, 91, 97, 121, 133, 139, 151, 157, 163, 169, 181, 187, 193, 199, 205, 211], attacks={0}
+  Cluster 82: IDs=[127, 175], attacks={8} <-- SYBIL
+  Cluster 83: IDs=[229, 235], attacks=set()
+  Cluster 84: IDs=[7, 13, 19, 25, 193, 205, 211, 217, 223, 241, 247, 265, 277, 283, 295, 313, 319, 337, 343, 349, 355, 361, 367, 373, 379, 397, 409, 427, 445, 469, 475, 487, 505, 511], attacks={0}
+  Cluster 85: IDs=[31, 37, 55, 61, 73, 85, 91, 97, 109, 115, 121, 133, 139, 151, 157, 163, 169, 175, 181, 229, 235, 271, 289, 301, 307, 325, 385, 391, 403, 415, 421, 433, 451, 457, 463, 493, 523, 547, 553, 565, 571, 577, 583, 589], attacks={0}
+  Cluster 86: IDs=[43, 49, 67], attacks={0}
+  Cluster 87: IDs=[259, 439], attacks={8} <-- SYBIL
+  Cluster 88: IDs=[517, 535], attacks=set()
+  Cluster 89: IDs=[7, 13, 19, 25, 193, 211, 265, 277, 295, 313, 319, 337, 343, 349, 355, 361, 367, 373, 379, 409, 427, 445, 469, 487, 511], attacks={0}
+  Cluster 90: IDs=[31, 37, 55, 61, 73, 85, 91, 97, 109, 121, 133, 139, 151, 157, 163, 169, 175, 181, 229, 235, 259, 271, 289, 301, 307, 385, 391, 403, 415, 421, 433, 451, 457, 463, 481, 493, 499, 523, 553, 565, 577, 589], attacks={0}
+  Cluster 91: IDs=[43, 49, 67], attacks={0}
+  Cluster 92: IDs=[205, 217, 223, 241, 247, 283, 397], attacks={8} <-- SYBIL
+  Cluster 93: IDs=[475, 505], attacks={8} <-- SYBIL
+  Cluster 94: IDs=[541, 559], attacks={0}
+  Cluster 95: IDs=[7, 13, 19, 25, 193, 205, 217, 223, 247, 265, 295, 313, 337, 343, 349, 355, 361, 373, 397, 409, 469, 475, 487, 529], attacks={0}
+  Cluster 96: IDs=[31, 37, 55, 73, 91, 97, 121, 175, 259, 271, 385, 457, 463, 553, 565, 583], attacks={0}
+  Cluster 97: IDs=[43, 67], attacks={0}
+  Cluster 98: IDs=[61, 85, 145, 415], attacks={8} <-- SYBIL
+  Cluster 99: IDs=[109, 133, 157, 403], attacks={0}
+  Cluster 100: IDs=[151, 163, 169, 181, 451, 493, 577, 589], attacks={0}
+  Cluster 101: IDs=[199, 229], attacks=set()
+  Cluster 102: IDs=[211, 241, 277, 283, 319, 367, 379, 427, 445, 505, 511], attacks={8} <-- SYBIL
+  Cluster 103: IDs=[235, 301, 307, 439, 523], attacks={8} <-- SYBIL
+  Cluster 104: IDs=[421, 571], attacks={0}
+  Cluster 105: IDs=[541, 559], attacks={0}
+  Cluster 106: IDs=[7, 13, 19, 37, 43, 49, 55, 67, 73, 295, 439, 511, 565, 703, 931, 961, 1039, 1207, 1429, 1441, 1483, 1585, 1633, 1639, 1675, 1693], attacks=set()
+  Cluster 107: IDs=[85, 91, 103, 109, 115, 121, 127, 139, 151, 421, 751, 787, 811, 1231, 1345, 1369, 1393, 1417, 1459, 1525, 1591, 1621, 1645], attacks=set()
+  Cluster 108: IDs=[331, 1027], attacks=set()
+  Cluster 109: IDs=[457, 553, 1075, 1159, 1375, 1537], attacks=set()
+  Cluster 110: IDs=[901, 1285], attacks=set()
+  Cluster 111: IDs=[1105, 1309], attacks=set()
+  Cluster 112: IDs=[7, 13, 19, 37, 43, 55, 67, 73, 439, 511, 565, 703, 931, 961, 1207, 1399, 1483, 1585, 1633, 1675, 1693], attacks=set()
+  Cluster 113: IDs=[49, 85, 139, 295, 313, 1315, 1381, 1429, 1441, 1459, 1639, 1645], attacks=set()
+  Cluster 114: IDs=[91, 109, 115, 121, 127, 151, 421, 751, 787, 811, 1231, 1345, 1369, 1393, 1417, 1525, 1591, 1621], attacks=set()
+  Cluster 115: IDs=[331, 1027], attacks=set()
+  Cluster 116: IDs=[901, 1285], attacks=set()
+  Cluster 117: IDs=[1075, 1375, 1537], attacks=set()
+  Cluster 118: IDs=[1105, 1309], attacks=set()
+  Cluster 119: IDs=[7, 13, 19], attacks={0}
+  Cluster 120: IDs=[25, 31, 37, 43, 49, 55, 79, 85, 91, 103, 109, 121, 133, 139, 151, 157, 163, 169, 181, 187, 193, 199, 217], attacks={0}
+  Cluster 121: IDs=[61, 73, 175], attacks=set()
+  Cluster 122: IDs=[7, 13], attacks=set()
+  Cluster 123: IDs=[25, 31], attacks=set()
+  Cluster 124: IDs=[7, 13, 19], attacks={0}
+  Cluster 125: IDs=[25, 31, 37, 43, 49, 55], attacks={0}
+  Cluster 126: IDs=[67, 103, 109, 151, 187], attacks=set()
+  Cluster 127: IDs=[79, 91, 205], attacks={0}
+  Cluster 128: IDs=[121, 139, 157, 217], attacks=set()
+  Cluster 129: IDs=[133, 163, 169, 193], attacks={0}
+  Cluster 130: IDs=[199, 211], attacks=set()
+  Cluster 131: IDs=[229, 235], attacks=set()
+  Cluster 132: IDs=[19, 67, 79, 85, 91, 97, 109, 121, 157, 235], attacks={16} <-- SYBIL
+  Cluster 133: IDs=[25, 31, 37, 43, 49, 133, 163, 169, 181, 193], attacks={0}
+  Cluster 134: IDs=[55, 205], attacks={0}
+  Cluster 135: IDs=[103, 139, 151, 187, 199, 211, 217], attacks={0}
+  Cluster 136: IDs=[7, 13, 19, 25, 193, 205, 211, 217, 223, 241, 247, 265, 277, 283, 295, 313, 319, 337, 349, 355, 361, 367, 373, 379, 409, 445, 469, 475, 487, 505, 511], attacks={0}
+  Cluster 137: IDs=[31, 37, 55, 73, 91, 97, 121, 175, 235, 259, 271, 301, 307, 439, 457, 463, 523, 583], attacks={0}
+  Cluster 138: IDs=[43, 49, 67], attacks={0}
+  Cluster 139: IDs=[61, 85, 109, 115, 133, 139, 151, 157, 163, 169, 343, 403, 415, 493, 529], attacks={0}
+  Cluster 140: IDs=[421, 571], attacks=set()
+  Cluster 141: IDs=[541, 559], attacks={0}
+  Cluster 142: IDs=[7, 247, 283, 289, 295, 325], attacks=set()
+  Cluster 143: IDs=[31, 37, 235], attacks=set()
+  Cluster 144: IDs=[253, 265, 271, 307], attacks=set()
+  Cluster 145: IDs=[337, 343, 349], attacks=set()
+  Cluster 146: IDs=[373, 379, 385], attacks=set()
+  Cluster 147: IDs=[7, 13, 193, 211, 217, 223, 241, 247, 265, 277, 313, 337, 343, 355, 397], attacks=set()
+  Cluster 148: IDs=[25, 295, 319, 349, 367, 373, 379, 409, 445], attacks=set()
+  Cluster 149: IDs=[31, 37, 43, 49, 55, 67, 73, 91, 175, 259, 301, 439, 457, 523], attacks=set()
+  Cluster 150: IDs=[145, 157, 205, 403, 427], attacks=set()
+  Cluster 151: IDs=[31, 37, 49, 55, 73, 91, 121, 175, 259, 307, 457, 463], attacks=set()
+  Cluster 152: IDs=[85, 403], attacks=set()
+  Cluster 153: IDs=[7, 247, 253, 265, 283, 295, 325], attacks=set()
+  Cluster 154: IDs=[25, 31, 37, 235, 331, 337, 343, 349], attacks=set()
+  Cluster 155: IDs=[55, 73, 115, 313], attacks=set()
+  Cluster 156: IDs=[145, 187, 271, 289, 535], attacks=set()
+  Cluster 157: IDs=[307, 373, 379, 385, 613], attacks={0}
+  Cluster 158: IDs=[391, 577], attacks=set()
+  Cluster 159: IDs=[619, 625, 637], attacks=set()
+
+  Summary:
+    Sybil clusters found: 159
+    IDs in Sybil clusters: 1782
+    Senders flagged as Sybil: 652
+
+============================================================
+STEP 4: Feature Separability Analysis
+============================================================
+
+  Feature                                   Benign       Attack      Sep
+  ----------------------------------------------------------------------
+  pos_variance                          35961.6880 5146414.6071    1.223 ***
+  pos_x_range                             181.2272    2858.3990    1.282 ***
+  pos_y_range                             448.7889    2444.4103    1.190 ***
+  is_constant_pos                           0.0112       0.2130    1.017 ***
+  implied_speed_mean                        8.7514     720.3164    1.185 ***
+  implied_speed_max                        25.0280    2822.6571    1.332 ***
+  implied_speed_var                       128.8883 2850667.0540    1.143 ***
+  implied_speed_median                      5.1956     386.1382    0.787 ***
+  speed_violation_rate                      0.0000       0.2570    1.794 ***
+  teleport_rate                             0.0000       0.2146    1.744 ***
+  claimed_speed_mean                       23.5842      23.8979    0.024
+  claimed_speed_var                         6.1720       8.2929    0.200 *
+  claimed_speed_max                        25.4629      26.2690    0.072
+  speed_mismatch_mean                      14.9640     730.3689    1.195 ***
+  speed_mismatch_max                       23.8783    2814.7725    1.332 ***
+  heading_change_mean                       0.6176       0.7712    0.308 ***
+  heading_change_max                        1.4475       1.9614    0.550 ***
+  heading_var                               0.5056       0.9028    0.517 ***
+  accel_mean                             5478.0223  351773.8879    1.180 ***
+  accel_max                             23330.2844 2283103.6976    1.226 ***
+  accel_var                           121127554.9696 1786145594264.0776    1.073 ***
+  msg_count                                92.2228      86.7500    0.073
+  msg_rate                                  8.6024       7.6362    0.019
+  time_span                                31.3462      30.9352    0.015
+  time_gap_mean                             0.5381       0.6214    0.141
+  time_gap_var                              1.2888       1.5089    0.041
+  time_gap_max                              2.8910       2.6852    0.041
+  rssi_mean                                 0.0000       0.0000    0.000
+  rssi_var                                  0.0000       0.0000    0.000
+  rssi_range                                0.0000       0.0000    0.002
+  noise_magnitude                           0.0000       0.0000    0.000
+  n_receivers                               8.0288       6.8148    0.253 *
+  min_neighbor_dist                        42.2514     235.8090    0.713 ***
+  max_position_overlap                      0.1395       0.1866    0.195 *
+  max_trajectory_corr                       0.9487       0.6490    1.188 ***
+  n_close_neighbors                         5.3942       4.8148    0.096
+  sybil_cluster_size                       35.1538      13.8796    0.842 ***
+  is_in_sybil_cluster                       0.9199       0.7222    0.633 ***
+  sybil_cluster_id                          0.5962       1.5370    0.595 ***
+
+  Top features by separation:
+    speed_violation_rate                1.794
+    teleport_rate                       1.744
+    implied_speed_max                   1.332
+    speed_mismatch_max                  1.332
+    pos_x_range                         1.282
+    accel_max                           1.226
+    pos_variance                        1.223
+    speed_mismatch_mean                 1.195
+    pos_y_range                         1.190
+    max_trajectory_corr                 1.188
+
+  Features with sep > 0.15: 26/39
+
+============================================================
+STEP 5: Saving to veremi_final_dataset
+============================================================
+  Type 3 messages -> data\veremi_final_dataset\veremi_type3_messages.csv (143309 rows)
+  Sender features -> data\veremi_final_dataset\veremi_sender_features.csv (732 rows)
+
+============================================================
+  COMPLETE in 40.7s
+  Senders:   732
+  Benign:    624
+  Attack:    108
+  Features:  39
+============================================================

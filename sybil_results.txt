@@ -1,0 +1,50 @@
+﻿============================================================
+  VANET ML Security ù Multi-Attack Detection System
+============================================================
+  Track:        a
+  Data dir:     data
+  Output dir:   results
+  Estimators:   50
+  Demo mode:    False
+============================================================
+
+--- Track A: Sybil Detection ---
+[Sybil] Loading per-sender features: data\veremi\..\veremi_final_dataset\veremi_sender_features.csv
+[Sybil] 322 senders (244 benign, 78 attack)
+[Sybil] Unique sender_ids: 75
+[Sybil] Train: 241 senders, Test: 81 senders
+[Sybil] Train attack rate: 24.07%
+[Sybil] Test attack rate:  24.69%
+[Sybil] Random Forest trained ù 50 trees, 28 features
+[Sybil] Top 10 features:
+    accel_var                      0.0784
+    accel_mean                     0.0764
+    rssi_range                     0.0647
+    heading_change_mean            0.0575
+    heading_change_max             0.0541
+    accel_max                      0.0527
+    pos_x_range                    0.0525
+    speed_discrepancy_max          0.0512
+    speed_max                      0.0501
+    pos_y_range                    0.0485
+[Plot] Confusion matrix saved to results\figures\sybil_confusion_matrix.png
+[Plot] Feature importance saved to results\figures\sybil_feature_importance.png
+[Plot] ROC curve saved to results\figures\sybil_roc_curve.png
+
+==================================================
+Track: SYBIL
+==================================================
+              precision    recall  f1-score   support
+
+           0       0.80      0.87      0.83        61
+           1       0.47      0.35      0.40        20
+
+    accuracy                           0.74        81
+   macro avg       0.63      0.61      0.62        81
+weighted avg       0.72      0.74      0.73        81
+
+
+[Report] Metrics saved to results\figures\metrics_summary.csv
+[Report] Full report saved to results\figures\evaluation_report.txt
+
+[OK] Pipeline complete in 0.9s
